@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <title>Food App</title>
+
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+
+        }
+
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            background-color: #8893f1;
+            
+        }
+
+        .nav ul{
+            display: flex;
+            flex-direction: row;
+            margin: 10px;
+            padding: 5px;
+
+        }
+
+         li {
+            list-style: none;
+            margin-left: 25px;
+            font-size: 20px
+            }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 6fr 6fr;
+            height: 550px;
+        }
+
+        article {
+            height: 650px;
+            background-size: 100% 100%;
+            font-family: sans-serif;
+            background-image: url(delivery5.jpg);
+            border-radius: 8px;
+            background-color: rgb(255 255 255);
+        }
+
+        .offer {
+            background-color: #f1412e;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+            width: 250px;
+            text-align: center;
+            font-weight: bold;
+            margin-top: 20px;
+            font-size: 30px;
+            margin-left: 70px;
+        }
+
+        .hero-title {
+            font-size: 60px;
+            font-weight: bold;
+            margin-top: 60px;
+            color: #461802;
+        }
+
+        .hero-subtitle {
+            font-size: 50px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .hero-text {
+            width: 500px;
+            text-align: justify;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            line-height: 30px;
+            font-style: italic;
+        }
+
+        .buttons {
+            margin-top: 50px;
+        }
+
+        .btn-explore {
+            background-color: rgb(97, 97, 242);
+            color: white;
+            font-size: 15px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .btn-collections {
+            background-color: rgb(109, 86, 238);
+            color: white;
+            font-size: 15px;
+            padding: 15px;
+            margin-left: 20px;
+            border-radius: 10px;
+        }
+
+        .details {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .details .hotels,
+        .city,
+        .user {
+            background-color: #737585;
+            padding: 10px;
+            border-radius: 5px;
+            margin-left: 5px;
+            margin-top: 150px;
+            color: #c3bfec
+        }
+
+        .titile {
+            display: flex;
+            flex-direction: row;
+            color: floralwhite;
+            justify-content: center;
+        }
+
+        .card {
+            box-shadow: 2px 2px 2px gray;
+
+            width: 220px;
+
+            margin: 30px;
+
+            font-family: Arial;
+
+            border-radius: 10px;
+            justify-content: center;
+        }
+
+        .card-img {
+            width: 100%;
+
+            height: 150px;
+
+            border-top-left-radius: 10px;
+
+            border-top-right-radius: 10px;
+        }
+
+        .card-body {
+            padding: 20px;
+
+            height: 160px;
+        }
+
+        .card-title {
+            font-size: 23px;
+
+            font-weight: bold;
+
+            text-align: center;
+        }
+
+        .ratings {
+            color: goldenrod;
+
+            text-align: center;
+        }
+
+        
+
+        
+
+        .card-footer {
+            display: grid;
+
+            grid-template-columns: 6fr 6fr;
+        }
+
+        .btn-enroll {
+            background-color: blue;
+
+            color: white;
+
+            padding: 10px;
+
+            text-align: center;
+
+            border-bottom-left-radius: 10px;
+        }
+
+        .btn-share {
+            background-color: whitesmoke;
+
+            padding: 10px;
+
+            text-align: center;
+
+            border-bottom-right-radius: 10px;
+        }
+
+        section {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <span class="brand"><span class="bi bi-fork-knife">Food App</span></span>
+        </div>
+        <div class="nav">
+            <ul>
+                 <li><a href="index.html">Home</a></li>
+
+
+                <li><a href="About.html">About</a></li>
+
+
+                <li><a href="contact.html">Contact</a></li>
+
+
+                <li><a href="services.html">Services</a></li>
+            </ul>
+            </nav>
+        </div>
+        <div>
+            <span><input type="search" placeholder="Search"></span>
+            <span class="bi bi-cart"></span>
+        </div>
+    </header>
+    <section class="hero">
+        <article>
+
+        </article>
+        <div class="sec-2">
+            <div class="sec-1">
+
+                <div class="hero-title">Order Your Next</div>
+                <div class="hero-subtitle">Delicius Food</div>
+                <div class="hero-text">
+                    Immerse yourself in hand-picked narratives from the world's most remote corners. Curated stories for
+                    the discerning modern traveler.
+                    the discerning modern traveler.
+
+                </div>
+
+                <div class="buttons">
+                    <span class="btn-explore">Order Now ₹</span>
+                    <span class="btn-collections"><span class="bi bi-cart">View Cart</span></span>
+                    <span class="offer">FLAT-50% OFF</span>
+
+                </div>
+
+
+            </div>
+
+            <div class="details">
+                <div class="hotels"><span class="bi bi-fork-knife">3000 Resturents</span></div>
+                <div class="city"><span class="bi bi-geo-alt-fill">800 City</span></div>
+                <div class="user"><span class="bi bi-emoji-smile">8 Billion order Recived</span></div>
+            </div>
+
+    </section>
+    <section>
+        <div class="card">
+            <div class="card-header">
+                <img src="veg.jpg" class="card-img" alt="veg" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title"><span class="bi bi-box-arrow-up-right">-Veg Thali</span></div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul>
+                        <li class="bi bi-calendar-date">BUY1 GET1</li>
+
+                        <li class="bi bi-person-fill">By Zomato</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-cart">cart</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img src="paneer.jpg" class="card-img" alt="foodcard" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Panner</div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul>
+                        <li class="bi bi-calendar-date">BUY2 GET 50%</li>
+
+                        <li class="bi bi-person-fill">By Zomato</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-cart">Cart</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img src="chicken.jpg" class="card-img" alt="chicken" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Chicken</div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul>
+                        <li class="bi bi-calendar-date">BUY 2 GET 50%</li>
+
+                        <li class="bi bi-person-fill">ZOMATO</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-cart">Cart</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img src="pizza.jpg" class="card-img" alt="download" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Pizza</div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul>
+                        <li class="bi bi-calendar-date">BUY 2 GET 50%</li>
+
+                        <li class="bi bi-person-fill">ZOMATO</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-cart">Cart</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img src="zomato.jpg" class="card-img" alt="download" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Zomato Card</div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul>
+                        <li class="bi bi-calendar-date">BUY 2 GET 50%</li>
+
+                        <li class="bi bi-person-fill">ZOMATO</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-share">Share</div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <div class="card-header">
+                <img src="foodimg.png" class="card-img" alt="download" />
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Unltimate</div>
+
+                <div class="ratings">
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+
+                    <span class="bi bi-star-fill"></span>
+                </div>
+
+                <div>
+                    <ul class="course-details">
+                        <li class="bi bi-calendar-date">BUY 2 GET 50%</li>
+
+                        <li class="bi bi-person-fill">ZOMATO</li>
+
+                        <li class="bi bi-clock-fill">OFFER TODAY</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Order</div>
+
+                <div class="btn-share bi bi-cart">cart</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
